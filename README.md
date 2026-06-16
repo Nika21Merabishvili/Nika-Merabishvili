@@ -26,10 +26,7 @@ Python developer based in Tbilisi 🇬🇪, building automation tools and databa
 
 ### 📌 Projects
 - **[Habbitly](https://github.com/Nika21Merabishvili/Habbitly-BTU-Final-Project)** — habit-tracking desktop app · `Python` `PyQt` `SQLite`
-- **[EzSQL](https://github.com/Nika21Merabishvili/EzSQL)** — _[one line: what it does]_ · `JavaScript` `SQL`
+- **[EzSQL](https://github.com/Nika21Merabishvili/EzSQL)** — Online SQL editor · `JavaScript` `SQL`
 - **[FitExp](https://github.com/Nika21Merabishvili/FitExp-Front-end-Website)** — responsive fitness site · `HTML` `CSS`
 
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Nika21Merabishvili&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nika21Merabishvili&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+
